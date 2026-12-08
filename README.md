@@ -1,16 +1,21 @@
-## Hi there 👋
+# Ahmed Ghobber
 
-<!--
-**ahmedghobber/ahmedghobber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**English Teacher | MA in English for Science and Technology | Riyadh, Saudi Arabia**
 
-Here are some ideas to get you started:
+I am an English as a Foreign Language (EFL) teacher based in Riyadh since 2026, originally from Tunisia. I hold a master's degree in English for Science and Technology from the Higher Institute of Applied Studies in Humanities of Gafsa. I also have a background in sales, which shapes how I present, communicate and motivate learners.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+- Interactive English lessons built on cooperative learning
+- Vocabulary, reading and grammar games on Quizlet, Wordwall, Baamboozle and Educaplay
+- Research on textbook evaluation and teaching literature in the EFL classroom
+
+## Research
+- Master's thesis (Zenodo): https://doi.org/10.5281/zenodo.24956021
+- ORCID: https://orcid.org/0009-0003-8876-8136
+
+## Find me
+- Website: https://www.ahmedghobber.com
+- LinkedIn: https://www.linkedin.com/in/amedghobber
+- Google Scholar: https://scholar.google.com/citations?user=6v3kf2wAAAAJ
+- Academia.edu: https://independent.academia.edu/AhmedGhobber
+- Email: amedghobber@gmail.com
