@@ -10,12 +10,12 @@ I am an English as a Foreign Language (EFL) teacher based in Riyadh since 2026, 
 - Research on textbook evaluation and teaching literature in the EFL classroom
 
 ## Research
-- Master's thesis (Zenodo): https://doi.org/10.5281/zenodo.24956021
+- Master's thesis (Zenodo): https://doi.org/10.5281/zenodo.25240525
 - ORCID: https://orcid.org/0009-0003-8876-8136
 
 ## Find me
 - Website: https://www.ahmedghobber.com
-- LinkedIn: https://www.linkedin.com/in/amedghobber
+- LinkedIn: https://www.linkedin.com/in/ahmedghobber
 - Google Scholar: https://scholar.google.com/citations?user=6v3kf2wAAAAJ
 - Academia.edu: https://independent.academia.edu/AhmedGhobber
 - Email: contact@ahmedghobber.com
