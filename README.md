@@ -18,4 +18,4 @@ I am an English as a Foreign Language (EFL) teacher based in Riyadh since 2026, 
 - LinkedIn: https://www.linkedin.com/in/amedghobber
 - Google Scholar: https://scholar.google.com/citations?user=6v3kf2wAAAAJ
 - Academia.edu: https://independent.academia.edu/AhmedGhobber
-- Email: amedghobber@gmail.com
+- Email: contact@ahmedghobber.com
